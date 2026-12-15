@@ -1,4 +1,4 @@
-<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:20. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
+<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:43. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
 
 # Crow Ashgrave
 
@@ -19,7 +19,7 @@
 ## Combate
 - **HP:** 7 / 8
 - **Hit Dice:** 1 / 1 (d6)
-- **AC:** 12 · 15 com Mage Armor
+- **AC:** 15 · 15 com Mage Armor
 - **Initiative:** +4
 - **Ataques:**
   - Fire Bolt: +5 to hit · 1d10 fire · longe
@@ -43,7 +43,7 @@
 - **Spellcasting Ability:** INT
 - **Spell Save DC:** 13
 - **Spell Attack:** +5
-- **Spell Slots:** nível 1: 2/2 livres
+- **Spell Slots:** nível 1: 1/2 livres
 - **Cantrips:** Fire Bolt, Elementalism, Mage Hand
 - **Spellbook:** Burning Hands, Grease, Mage Armor, Shield, Find Familiar, Disguise Self
 - **Preparadas:** Burning Hands, Grease, Mage Armor, Shield

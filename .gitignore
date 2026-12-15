@@ -10,3 +10,6 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Pacote temporario da pagina do jogo (o sincronizar-git.ps1 desfaz e apaga)
+campanhas/_sync-*.json
