@@ -1,4 +1,4 @@
-<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:09. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
+<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:39. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
 
 # Campanha: A Fronteira de Glasswyrm
 

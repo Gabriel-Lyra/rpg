@@ -1,4 +1,4 @@
-<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:09. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
+<!-- Gerado pelo artifact Mestre da Taverna em 2026-12-15 03:20. A cópia principal está no artifact: edições feitas aqui são sobrescritas no próximo salvamento. -->
 
 # Crow Ashgrave
 
@@ -66,7 +66,7 @@
 - Tinderbox (pequeno)
 - Anel de sinete Ashgrave (pequeno): escondido
 - Dados de osso (pequeno)
-- **Consumíveis:** frascos de óleo 10 · poções 0 · rações 5 · tochas 4
+- **Consumíveis:** frascos de óleo 10 · poções 0 · rações 4 · tochas 4
 
 ## Quem é
 - **Aparência:** 29 anos, cabelo preto, barba curta. Botas e manoplas de couro, capa preta com detalhes cinza, roupas brancas.
