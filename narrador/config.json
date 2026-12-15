@@ -1,0 +1,8 @@
+{
+  "voz": "pt-BR-AntonioNeural",
+  "velocidade": "-5%",
+  "tom": "-2Hz",
+  "pausa_entre_paragrafos": 0.35,
+  "max_caracteres_por_trecho": 400,
+  "restaurar_area_de_transferencia": true
+}

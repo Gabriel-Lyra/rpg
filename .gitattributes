@@ -1,0 +1,4 @@
+# O artifact grava os arquivos com LF; mantém assim e evita os avisos de CRLF.
+* text=auto eol=lf
+# Scripts do Windows precisam de CRLF.
+*.bat text eol=crlf

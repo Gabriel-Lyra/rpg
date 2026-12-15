@@ -1,0 +1,12 @@
+# Ambiente Python do narrador (recriado pelo instalar.bat)
+narrador/.venv/
+__pycache__/
+*.pyc
+
+# Visual Studio
+.vs/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
