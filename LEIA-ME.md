@@ -19,7 +19,7 @@ Os arquivos em `campanhas/` são gerados pelo artifact. **Edições feitas à m�
 2. **Git:** já configurado (`git push` com a conta Gabriel-Lyra pelo Git Credential Manager).
 3. **Tarefa agendada:** no PowerShell, rode uma vez:
    ```
-   $a = New-ScheduledTaskAction -Execute "powershell.exe" -Argument '-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "D:\Customizations\Programing\RPG\sincronizar-git.ps1"'
+   $a = New-ScheduledTaskAction -Execute "wscript.exe" -Argument '"D:\Customizations\Programing\RPG\sincronizar-oculto.vbs"'
    $t = New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 10)
    Register-ScheduledTask -TaskName "RPG - sincronizar GitHub" -Action $a -Trigger $t
    ```
@@ -37,7 +37,8 @@ Não jogue pelo chat do Projeto: o chat não escreve no artifact, e as duas vers
 ```
 RPG/
   LEIA-ME.md
-  sincronizar-git.ps1          → envia a pasta para o GitHub (tarefa agendada)
+  sincronizar-git.ps1          → desfaz o pacote do jogo e envia a pasta para o GitHub
+  sincronizar-oculto.vbs       → roda o script acima sem abrir janela (é o que a tarefa chama)
   .gitignore, .gitattributes
   projeto/
     instrucoes-do-projeto.md   → instruções do Projeto "RPG"
